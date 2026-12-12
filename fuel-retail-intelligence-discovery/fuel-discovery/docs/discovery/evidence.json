@@ -1,0 +1,611 @@
+{
+  "inventory": {
+    "01-dados-abertos-precos-gasolina-etanol.csv": {
+      "rows": 45234,
+      "columns": [
+        "Regiao - Sigla",
+        "Estado - Sigla",
+        "Municipio",
+        "Revenda",
+        "CNPJ da Revenda",
+        "Nome da Rua",
+        "Numero Rua",
+        "Complemento",
+        "Bairro",
+        "Cep",
+        "Produto",
+        "Data da Coleta",
+        "Valor de Venda",
+        "Valor de Compra",
+        "Unidade de Medida",
+        "Bandeira"
+      ],
+      "duplicates": 0,
+      "nulls": {
+        "Regiao - Sigla": 0,
+        "Estado - Sigla": 0,
+        "Municipio": 0,
+        "Revenda": 0,
+        "CNPJ da Revenda": 0,
+        "Nome da Rua": 0,
+        "Numero Rua": 3,
+        "Complemento": 35237,
+        "Bairro": 83,
+        "Cep": 0,
+        "Produto": 0,
+        "Data da Coleta": 0,
+        "Valor de Venda": 0,
+        "Valor de Compra": 45234,
+        "Unidade de Medida": 0,
+        "Bandeira": 0
+      }
+    },
+    "02-cados-abertos-preco-gasolina-etanol.csv": {
+      "rows": 44931,
+      "columns": [
+        "Regiao - Sigla",
+        "Estado - Sigla",
+        "Municipio",
+        "Revenda",
+        "CNPJ da Revenda",
+        "Nome da Rua",
+        "Numero Rua",
+        "Complemento",
+        "Bairro",
+        "Cep",
+        "Produto",
+        "Data da Coleta",
+        "Valor de Venda",
+        "Valor de Compra",
+        "Unidade de Medida",
+        "Bandeira"
+      ],
+      "duplicates": 4,
+      "nulls": {
+        "Regiao - Sigla": 0,
+        "Estado - Sigla": 0,
+        "Municipio": 0,
+        "Revenda": 0,
+        "CNPJ da Revenda": 0,
+        "Nome da Rua": 0,
+        "Numero Rua": 3,
+        "Complemento": 35113,
+        "Bairro": 93,
+        "Cep": 0,
+        "Produto": 0,
+        "Data da Coleta": 0,
+        "Valor de Venda": 0,
+        "Valor de Compra": 44931,
+        "Unidade de Medida": 0,
+        "Bandeira": 0
+      }
+    },
+    "bcdata.sgs.1.csv": {
+      "rows": 236,
+      "columns": [
+        "data",
+        "valor"
+      ],
+      "duplicates": 0,
+      "nulls": {
+        "data": 0,
+        "valor": 0
+      }
+    },
+    "bcdata.sgs.11.csv": {
+      "rows": 236,
+      "columns": [
+        "data",
+        "valor"
+      ],
+      "duplicates": 0,
+      "nulls": {
+        "data": 0,
+        "valor": 0
+      }
+    },
+    "bcdata.sgs.433.csv": {
+      "rows": 11,
+      "columns": [
+        "data",
+        "valor"
+      ],
+      "duplicates": 0,
+      "nulls": {
+        "data": 0,
+        "valor": 0
+      }
+    },
+    "dados-cadastrais-revendedores-varejistas-combustiveis-automoveis.csv": {
+      "rows": 45887,
+      "columns": [
+        "CODIGOISIMP",
+        "AUTORIZACAO",
+        "DATAPUBLICACAO",
+        "RAZAOSOCIAL",
+        "CNPJ",
+        "ENDERECO",
+        "COMPLEMENTO",
+        "BAIRRO",
+        "CEP",
+        "UF",
+        "MUNICIPIO",
+        "BANDEIRA",
+        "DATAVINCULACAO"
+      ],
+      "duplicates": 0,
+      "nulls": {
+        "CODIGOISIMP": 0,
+        "AUTORIZACAO": 1,
+        "DATAPUBLICACAO": 1,
+        "RAZAOSOCIAL": 0,
+        "CNPJ": 0,
+        "ENDERECO": 0,
+        "COMPLEMENTO": 32529,
+        "BAIRRO": 112,
+        "CEP": 0,
+        "UF": 0,
+        "MUNICIPIO": 0,
+        "BANDEIRA": 0,
+        "DATAVINCULACAO": 1
+      }
+    },
+    "vendas-combustiveis-m3-1990-2025.csv": {
+      "rows": 95472,
+      "columns": [
+        "ANO",
+        "MÊS",
+        "GRANDE REGIÃO",
+        "UNIDADE DA FEDERAÇÃO",
+        "PRODUTO",
+        "VENDAS"
+      ],
+      "duplicates": 0,
+      "nulls": {
+        "ANO": 0,
+        "MÊS": 0,
+        "GRANDE REGIÃO": 0,
+        "UNIDADE DA FEDERAÇÃO": 0,
+        "PRODUTO": 0,
+        "VENDAS": 0
+      }
+    }
+  },
+  "api": {
+    "pagination": {
+      "filtroPesquisa": "",
+      "numeroPagina": 1,
+      "tamanhoPagina": 5000,
+      "totalRegistro": 1526,
+      "totalPagina": 1
+    },
+    "rows": 1526,
+    "columns": [
+      "codigoSIMP",
+      "autorizacao",
+      "dataPublicacao",
+      "razaoSocial",
+      "cnpj",
+      "endereco",
+      "complemento",
+      "bairro",
+      "cep",
+      "uf",
+      "municipio",
+      "distribuidora",
+      "dataVinculacao",
+      "classe",
+      "produtos",
+      "latitude",
+      "longitude",
+      "latitude_ANP4C",
+      "longitude_ANP4C",
+      "validacao",
+      "estimativaAcuracia",
+      "srid",
+      "src",
+      "dataObtencao",
+      "origemInformacao",
+      "situacaoConstatada",
+      "observacao",
+      "statusSIGAF",
+      "inadimplenciaPMQC"
+    ],
+    "unique": {
+      "cnpj": 1526,
+      "codigoSIMP": 1526,
+      "autorizacao": 1526
+    },
+    "empty": {
+      "codigoSIMP": 0,
+      "autorizacao": 0,
+      "dataPublicacao": 0,
+      "razaoSocial": 0,
+      "cnpj": 0,
+      "endereco": 0,
+      "complemento": 1413,
+      "bairro": 0,
+      "cep": 0,
+      "uf": 0,
+      "municipio": 0,
+      "distribuidora": 0,
+      "dataVinculacao": 0,
+      "classe": 1524,
+      "produtos": 0,
+      "latitude": 5,
+      "longitude": 5,
+      "latitude_ANP4C": 5,
+      "longitude_ANP4C": 5,
+      "validacao": 5,
+      "estimativaAcuracia": 257,
+      "srid": 5,
+      "src": 5,
+      "dataObtencao": 3,
+      "origemInformacao": 3,
+      "situacaoConstatada": 261,
+      "observacao": 1513,
+      "statusSIGAF": 1526,
+      "inadimplenciaPMQC": 0
+    },
+    "brands": {
+      "BANDEIRA BRANCA": 430,
+      "IPIRANGA": 404,
+      "VIBRA": 338,
+      "RAIZEN": 328,
+      "ALE": 18,
+      "RODOIL": 5,
+      "NEXTA": 2,
+      "D`MAIS": 1
+    },
+    "products": {
+      "GASOLINA C COMUM": 1511,
+      "ETANOL HIDRATADO COMUM": 1505,
+      "GASOLINA C COMUM ADITIVADA": 1383,
+      "ÓLEO DIESEL B S10 - COMUM": 879,
+      "ETANOL HIDRATADO ADITIVADO": 375,
+      "ÓLEO DIESEL B S10 - ADITIVADO": 336,
+      "GÁS NATURAL VEICULAR": 290,
+      "ÓLEO DIESEL B S500 - COMUM": 211,
+      "GASOLINA C PREMIUM": 149,
+      "GASOLINA C PREMIUM ADITIVADA": 142,
+      "ÓLEO DIESEL B S500 - ADITIVADO": 27,
+      "QUEROSENE DE AVIAÇÃO (JET A-1)": 4,
+      "GASOLINA DE AVIAÇÃO": 2
+    },
+    "product_rows": 6814,
+    "duplicate_products": 0,
+    "zero_tank": 289,
+    "zero_nozzles": 198,
+    "cep_lengths": {
+      "7": 1522,
+      "8": 4
+    },
+    "geo_status": {
+      "Posição Geográfica não validada": 1521,
+      "": 5
+    }
+  },
+  "registry": {
+    "unique": {
+      "CNPJ": 45887,
+      "CODIGOISIMP": 45887,
+      "AUTORIZACAO": 45824
+    },
+    "duplicate_authorization_excess": 62
+  },
+  "api_registry": {
+    "matched": 1524,
+    "api_only": 2,
+    "csv_only": 1,
+    "different": {
+      "codigoSIMP": 0,
+      "distribuidora": 0,
+      "dataVinculacao": 0,
+      "autorizacao": 0,
+      "cep": 0
+    }
+  },
+  "prices": {
+    "rows": 90165,
+    "cnpjs": 6585,
+    "candidate_key_duplicates": 4,
+    "multiple_brands": 48,
+    "same_day_brand_conflicts": 0,
+    "matched_rows": 85536,
+    "matched_cnpjs": 6211,
+    "different_brand": 4616,
+    "link_after_price": 5076,
+    "products": {
+      "GASOLINA": 34315,
+      "ETANOL": 28958,
+      "GASOLINA ADITIVADA": 26892
+    }
+  },
+  "workbook": {
+    "sheets": [
+      "Plan1"
+    ],
+    "rows": 702,
+    "cols": 30,
+    "formulas": 327,
+    "merged": 1,
+    "hidden_rows": 5,
+    "pivots": 10,
+    "charts": 10
+  },
+  "caches": [
+    {
+      "name": "xl/pivotCache/pivotCacheDefinition1.xml",
+      "rows": 1215,
+      "fields": [
+        "COMBUSTÍVEL",
+        "ANO",
+        "SEGMENTO",
+        "ESTADO",
+        "UNIDADE",
+        "Jan",
+        "Fev",
+        "Mar",
+        "Abr",
+        "Mai",
+        "Jun",
+        "Jul",
+        "Ago",
+        "Set",
+        "Out",
+        "Nov",
+        "Dez"
+      ],
+      "years": [
+        "2012",
+        "2026"
+      ],
+      "products": [
+        "ÓLEO DIESEL (m3)"
+      ],
+      "missing_month_values": 162,
+      "duplicate_dimensions": 0
+    },
+    {
+      "name": "xl/pivotCache/pivotCacheDefinition2.xml",
+      "rows": 1890,
+      "fields": [
+        "COMBUSTÍVEL",
+        "ANO",
+        "REGIÃO",
+        "ESTADO",
+        "UNIDADE",
+        "Jan",
+        "Fev",
+        "Mar",
+        "Abr",
+        "Mai",
+        "Jun",
+        "Jul",
+        "Ago",
+        "Set",
+        "Out",
+        "Nov",
+        "Dez"
+      ],
+      "years": [
+        "2013",
+        "2026"
+      ],
+      "products": [
+        "ÓLEO DIESEL S-10 (m3)",
+        "ÓLEO DIESEL S-500 (m3)",
+        "ÓLEO DIESEL S-1800 (m3)",
+        "ÓLEO DIESEL MARÍTIMO (m3)",
+        "ÓLEO DIESEL (OUTROS ) (m3)"
+      ],
+      "missing_month_values": 270,
+      "duplicate_dimensions": 0
+    },
+    {
+      "name": "xl/pivotCache/pivotCacheDefinition3.xml",
+      "rows": 1080,
+      "fields": [
+        "COMBUSTÍVEL",
+        "ANO",
+        "REGIÃO",
+        "ESTADO",
+        "UNIDADE",
+        "Jan",
+        "Fev",
+        "Mar",
+        "Abr",
+        "Mai",
+        "Jun",
+        "Jul",
+        "Ago",
+        "Set",
+        "Out",
+        "Nov",
+        "Dez"
+      ],
+      "years": [
+        "2007",
+        "2026"
+      ],
+      "products": [
+        "GLP - Até P13 (m3)",
+        "GLP - Outros (m3)"
+      ],
+      "missing_month_values": 108,
+      "duplicate_dimensions": 0
+    },
+    {
+      "name": "xl/pivotCache/pivotCacheDefinition4.xml",
+      "rows": 1215,
+      "fields": [
+        "COMBUSTÍVEL",
+        "ANO",
+        "SEGMENTO",
+        "ESTADO",
+        "UNIDADE",
+        "Jan",
+        "Fev",
+        "Mar",
+        "Abr",
+        "Mai",
+        "Jun",
+        "Jul",
+        "Ago",
+        "Set",
+        "Out",
+        "Nov",
+        "Dez"
+      ],
+      "years": [
+        "2012",
+        "2026"
+      ],
+      "products": [
+        "ETANOL HIDRATADO (m3)"
+      ],
+      "missing_month_values": 162,
+      "duplicate_dimensions": 0
+    },
+    {
+      "name": "xl/pivotCache/pivotCacheDefinition5.xml",
+      "rows": 1215,
+      "fields": [
+        "COMBUSTÍVEL",
+        "ANO",
+        "SEGMENTO",
+        "ESTADO",
+        "UNIDADE",
+        "Jan",
+        "Fev",
+        "Mar",
+        "Abr",
+        "Mai",
+        "Jun",
+        "Jul",
+        "Ago",
+        "Set",
+        "Out",
+        "Nov",
+        "Dez"
+      ],
+      "years": [
+        "2012",
+        "2026"
+      ],
+      "products": [
+        "GASOLINA C (m3)"
+      ],
+      "missing_month_values": 162,
+      "duplicate_dimensions": 0
+    },
+    {
+      "name": "xl/pivotCache/pivotCacheDefinition6.xml",
+      "rows": 54,
+      "fields": [
+        "COMBUSTÍVEL",
+        "ANO",
+        "REGIÃO",
+        "ESTADO",
+        "UNIDADE",
+        "Jan",
+        "Fev",
+        "Mar",
+        "Abr",
+        "Mai",
+        "Jun",
+        "Jul",
+        "Ago",
+        "Set",
+        "Out",
+        "Nov",
+        "Dez",
+        "TOTAL"
+      ],
+      "years": [
+        "2025",
+        "2026"
+      ],
+      "products": [
+        "ÓLEO DIESEL (m3)"
+      ],
+      "missing_month_values": 54,
+      "duplicate_dimensions": 0
+    },
+    {
+      "name": "xl/pivotCache/pivotCacheDefinition7.xml",
+      "rows": 5832,
+      "fields": [
+        "COMBUSTÍVEL",
+        "ANO",
+        "REGIÃO",
+        "ESTADO",
+        "UNIDADE",
+        "Jan",
+        "Fev",
+        "Mar",
+        "Abr",
+        "Mai",
+        "Jun",
+        "Jul",
+        "Ago",
+        "Set",
+        "Out",
+        "Nov",
+        "Dez",
+        "TOTAL"
+      ],
+      "years": [
+        "2000",
+        "2026"
+      ],
+      "products": [
+        "GASOLINA C (m3)",
+        "GASOLINA DE AVIAÇÃO (m3)",
+        "QUEROSENE ILUMINANTE (m3)",
+        "QUEROSENE DE AVIAÇÃO (m3)",
+        "ÓLEO DIESEL (m3)",
+        "ÓLEO COMBUSTÍVEL (m3)",
+        "ETANOL HIDRATADO (m3)",
+        "GLP (m3)"
+      ],
+      "missing_month_values": 432,
+      "duplicate_dimensions": 0
+    }
+  ],
+  "sales": {
+    "years": [
+      "1990",
+      "2026"
+    ],
+    "products": [
+      "ETANOL HIDRATADO",
+      "GASOLINA C",
+      "GASOLINA DE AVIAÇÃO",
+      "GLP",
+      "QUEROSENE DE AVIAÇÃO",
+      "QUEROSENE ILUMINANTE",
+      "ÓLEO COMBUSTÍVEL",
+      "ÓLEO DIESEL"
+    ],
+    "duplicate_key": 0,
+    "2026": 2160
+  },
+  "reconciliation": {
+    "rows": 69552,
+    "matched": 69552,
+    "above_0_001": 0,
+    "max_difference": 0.0004982209065929055
+  },
+  "sha256": {
+    "01-dados-abertos-precos-gasolina-etanol.csv": "61f0af8de0a63bb8c83bbe2b56db7d87e21155595e3795919b5bf78f231cd685",
+    "02-cados-abertos-preco-gasolina-etanol.csv": "acf24035d34d81e0301fd0d3212329c9956fb64828fd70913afb1665bca62904",
+    "bcdata.sgs.1.csv": "25b8edcdffa8b62c48be207f0f4a71a2c1b5fb0fcbb2a4d1d05885aabe7ceae0",
+    "bcdata.sgs.11.csv": "499dc5f757dd5b3b3dcd528dc036c9df89a0bd45021c4ca8b08cfedb3cd49727",
+    "bcdata.sgs.433.csv": "4a707bd1a7e09412cee523ef4015438ca9121a59797140b09d677a1da4f0fbbb",
+    "dados-cadastrais-revendedores-varejistas-combustiveis-automoveis.csv": "0699eeb91152fe6c3ce2d7faf973a2c06189f3426fadf267dc87880787a6d564",
+    "vendas-combustiveis-m3-1990-2025.csv": "e2cb513e145c552c6c697969fda16a3b000ef9a3337226a1c80ba08f0a6b9228",
+    "Vendas_de_Combustiveis_m3 (1).xlsx": "968dcdf12fc4d356549b67955cd85b35ed2b7b8e0252021e76b4d455af02dc3f",
+    "postos_sp.json": "3c1d9c0849de293790d7084edb5f1fb2bda264c6526df4551f07b780dff6f8e3"
+  }
+}
